@@ -9,7 +9,8 @@
 >> ####    3. FXAA
 > #### 5. Box(ui) draw
 > #### 6. Text Draw
-
+##### 
+***
 ## Normal Object Draw
 * #### Object draw to G-Buffer(4 texture : position, color, normal, depth)
 * #### Objects depth draw per Object -> create shadow mapping texture
@@ -21,7 +22,7 @@
  Point Light | 128 x 128 | 32
  Deferred Light | None | INF
 ##### 
-#### Draw screen with above 5 textures
+* #### Draw screen with above 5 textures
 > ##### Position Texture		---|
 > ##### Color Texture		---|
 > ##### Depth Texture		---|
@@ -31,24 +32,27 @@
 ***
 ## Skybox Draw
 * #### draw skybox with 6 texture
+##### 
 ***
-
 ## Particle draw
 * #### Draw particles in premade updated particles with instancing
 * #### Instancing (Use same model & different color, pos, size)
+##### 
 ***
 ## PostProcess
 ***
 ### HDR (mipmap)
-###### Genereate Mipmap of screen
-###### Get Pixel(float color) from 1x1 Mipmap ans use it for HDR
-###### Reference : https://learnopengl.com/Advanced-Lighting/HDR
+* ###### Genereate Mipmap of screen
+* ###### Get Pixel(float color) from 1x1 Mipmap ans use it(Exposure) for HDR
+* ###### Reference : https://learnopengl.com/Advanced-Lighting/HDR
+##### 
 ***
 ### Bloom (do blooming)
-###### blooming bloom texture n(9) times
-###### Use Bloom Texture created after light pass
-###### And Combine screen & bloom result
-###### Reference : https://learnopengl.com/Advanced-Lighting/Bloom
+* ###### blooming bloom texture n(9) times
+* ###### Use Bloom Texture created after light pass
+* ###### And Combine screen & bloom result
+* ###### Reference : https://learnopengl.com/Advanced-Lighting/Bloom
+##### 
 ***
 ### FXAA (Anti-aliasing)
 ###### Reference : 
@@ -56,8 +60,10 @@
 > ###### https://www.geeks3d.com/20110405/fxaa-fast-approximate-anti-aliasing-demo-glsl-opengl-test-radeon-geforce/3/
 > ###### http://developer.download.nvidia.com/assets/gamedev/files/sdk/11/FXAA_WhitePaper.pdf
 > ###### http://iryoku.com/aacourse/downloads/09-FXAA-3.11-in-15-Slides.pdf
+##### 
 ***
 ## box(ui) draw
 ***
 ## Text Draw
 > #### Use text Texture
+##### 
