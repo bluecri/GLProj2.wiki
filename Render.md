@@ -11,7 +11,7 @@
 > #### 6. Text Draw
 ##### 
 ***
-## Normal Object Draw
+## 1. Normal Object Draw
 * #### Object draw to G-Buffer(4 texture : position, color, normal, depth)
 * #### Objects depth draw per Object -> create shadow mapping texture
 * #### Use 1 texture (8192 x 6144)
@@ -30,31 +30,31 @@
 > ##### Deferred Light Info	---|------|--- Screen Texture
 ##### 
 ***
-## Skybox Draw
+## 2. Skybox Draw
 * #### draw skybox with 6 texture
 ##### 
 ***
-## Particle draw
+## 3. Particle draw
 * #### Draw particles in premade updated particles with instancing
 * #### Instancing (Use same model & different color, pos, size)
 ##### 
 ***
-## PostProcess
+## 4. PostProcess
 ***
-### HDR (mipmap)
+### 4.1 HDR (mipmap)
 * ###### Genereate Mipmap of screen
 * ###### Get Pixel(float color) from 1x1 Mipmap ans use it(Exposure) for HDR
 * ###### Reference : https://learnopengl.com/Advanced-Lighting/HDR
 ##### 
 ***
-### Bloom (do blooming)
+### 4.2 Bloom (do blooming)
 * ###### blooming bloom texture n(9) times
 * ###### Use Bloom Texture created after light pass
 * ###### And Combine screen & bloom result
 * ###### Reference : https://learnopengl.com/Advanced-Lighting/Bloom
 ##### 
 ***
-### FXAA (Anti-aliasing)
+### 4.3 FXAA (Anti-aliasing)
 ###### Reference : 
 > ###### https://github.com/McNopper/OpenGL/blob/master/Example42
 > ###### https://www.geeks3d.com/20110405/fxaa-fast-approximate-anti-aliasing-demo-glsl-opengl-test-radeon-geforce/3/
@@ -62,8 +62,8 @@
 > ###### http://iryoku.com/aacourse/downloads/09-FXAA-3.11-in-15-Slides.pdf
 ##### 
 ***
-## box(ui) draw
+## 5. box(ui) draw
 ***
-## Text Draw
+## 6. Text Draw
 > #### Use text Texture
 ##### 
