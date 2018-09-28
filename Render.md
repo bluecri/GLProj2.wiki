@@ -23,11 +23,11 @@
  Deferred Light | None | INF
 ##### 
 * #### Draw screen with above 5 textures
-> ##### Position Texture		---|
-> ##### Color Texture		---|
-> ##### Depth Texture		---|
-> ##### Shadow Texture		---|	|--- Bloom Texture
-> ##### Deferred Light Info	---|------|--- Screen Texture
+> ##### Position Texture     ─┐
+> ##### Color Texture         ┤
+> ##### Depth Texture         ┤
+> ##### Shadow Texture        ┤       ┌── Bloom Texture
+> ##### Deferred Light Info   ┴───────┴── Screen Texture
 ##### 
 ***
 ## 2. Skybox Draw
