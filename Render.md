@@ -8,7 +8,7 @@
 >> ####    [2. Bloom](https://github.com/bluecri/GLProj2/wiki/Render#42-bloom-do-blooming)
 >> ####    [3. FXAA](https://github.com/bluecri/GLProj2/wiki/Render#43-fxaa-anti-aliasing)
 > #### [5. Box(ui) draw](https://github.com/bluecri/GLProj2/wiki/Render#5-boxui-draw-1)
-> #### [6. Text Draw](https://github.com/bluecri/GLProj2/wiki/Render#6-text-draw)
+> #### [6. Text Draw](https://github.com/bluecri/GLProj2/wiki/Render#6-text-draw-1)
 ##### 
 ***
 ## 1. Normal Object Draw
