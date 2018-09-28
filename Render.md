@@ -11,8 +11,8 @@
 > #### 6. Text Draw
 
 ## Normal Object Draw
-#### Object draw to G-Buffer(4 texture : position, color, normal, depth)
-#### Objects depth draw per Object -> create shadow mapping texture
+#### * Object draw to G-Buffer(4 texture : position, color, normal, depth)
+#### * Objects depth draw per Object -> create shadow mapping texture
 > ##### Use 1 texture (8192 x 6144)
 > ##### Light | Size | Num Limit
 > ##### ------------ | ------------- | -------------
@@ -30,12 +30,12 @@
 ##### 
 ***
 ## Skybox Draw
-#### draw skybox with 6 texture
+#### * draw skybox with 6 texture
 ***
 
 ## Particle draw
-#### Draw particles in premade updated particles with instancing
-#### Instancing (Use same model & different color, pos, size)
+#### * Draw particles in premade updated particles with instancing
+#### * Instancing (Use same model & different color, pos, size)
 ***
 ## PostProcess
 ***
