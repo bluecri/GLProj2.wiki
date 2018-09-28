@@ -6,7 +6,7 @@
 > #### [4. PostProcess](https://github.com/bluecri/GLProj2/wiki/Render#4-postprocess)
 >> ####    [1. HDR](https://github.com/bluecri/GLProj2/wiki/Render#41-hdr-mipmap)
 >> ####    [2. Bloom](https://github.com/bluecri/GLProj2/wiki/Render#42-bloom-do-blooming)
->> ####    [3. FXAA]
+>> ####    [3. FXAA](https://github.com/bluecri/GLProj2/wiki/Render#43-fxaa-anti-aliasing)
 > #### [5. Box(ui) draw]
 > #### [6. Text Draw]
 ##### 
