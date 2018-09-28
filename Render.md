@@ -23,7 +23,7 @@
  Deferred Light | None | INF
 ##### 
 * #### Draw screen with above 5 textures
-> ##### Position Texture&npsp&npsp&npsp&npsp&npsp─┐
+> ##### Position Texture&npsp;&npsp;&npsp;&npsp;&npsp;─┐
 > ##### Color Texture&npsp&npsp&npsp&npsp&npsp┤
 > ##### Depth Texture         ┤
 > ##### Shadow Texture        ┤       ┌── Bloom Texture
