@@ -1,6 +1,6 @@
 ## Render Process
 ####
-> #### 1. Normal object
+> #### 1. [Normal object](https://github.com/bluecri/GLProj2/wiki/Render#1-normal-object-draw)
 > #### 2. Skybox
 > #### 3. Particle
 > #### 4. PostProcess
