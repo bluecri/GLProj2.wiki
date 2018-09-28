@@ -68,4 +68,5 @@
 ***
 ## 6. Text Draw
 > #### Use text Texture
+###### Reference : http://www.opengl-tutorial.org/kr/intermediate-tutorials/tutorial-11-2d-text/
 ##### 
