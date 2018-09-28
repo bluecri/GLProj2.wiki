@@ -1,4 +1,3 @@
-# Render
 ## Render Process
 ####
 > #### 1. Normal object
