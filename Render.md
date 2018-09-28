@@ -24,11 +24,11 @@
 ##### 
 <pre>
 * #### Draw screen with above 5 textures
-> ##### Position Texture     ─┐
-> ##### Color Texture         ┤
-> ##### Depth Texture         ┤
-> ##### Shadow Texture        ┤       ┌── Bloom Texture
-> ##### Deferred Light Info   ┴───────┴── Screen Texture
+> ##### Position Texture     ──┐
+> ##### Color Texture        ──┤
+> ##### Depth Texture        ──┤
+> ##### Shadow Texture       ──┤       ┌── Bloom Texture
+> ##### Deferred Light Info  ──┴───────┴── Screen Texture
 </pre>
 ##### 
 ***
