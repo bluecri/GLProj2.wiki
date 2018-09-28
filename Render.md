@@ -22,12 +22,14 @@
  Point Light | 128 x 128 | 32
  Deferred Light | None | INF
 ##### 
+<pre>
 * #### Draw screen with above 5 textures
-> ##### Position Texture&npsp;&npsp;&npsp;&npsp;&npsp;─┐
-> ##### Color Texture&npsp&npsp&npsp&npsp&npsp┤
+> ##### Position Texture     ─┐
+> ##### Color Texture         ┤
 > ##### Depth Texture         ┤
 > ##### Shadow Texture        ┤       ┌── Bloom Texture
 > ##### Deferred Light Info   ┴───────┴── Screen Texture
+</pre>
 ##### 
 ***
 ## 2. Skybox Draw
