@@ -13,13 +13,13 @@
 ## Normal Object Draw
 * #### Object draw to G-Buffer(4 texture : position, color, normal, depth)
 * #### Objects depth draw per Object -> create shadow mapping texture
-> ##### Use 1 texture (8192 x 6144)
-> ##### Light | Size | Num Limit
-> ##### ------------ | ------------- | -------------
-> ##### Directional Light | 1024 x 1024 | 8
-> ##### Spot Light | 512 x 512 | 32
-> ##### Point Light | 128 x 128 | 32
-> ##### Deferred Light | None | INF
+* #### Use 1 texture (8192 x 6144)
+ Light | Size | Num Limit
+ ------------ | ------------- | -------------
+ Directional Light | 1024 x 1024 | 8
+ Spot Light | 512 x 512 | 32
+ Point Light | 128 x 128 | 32
+ Deferred Light | None | INF
 ##### 
 #### Draw screen with above 5 textures
 > ##### Position Texture		---|
