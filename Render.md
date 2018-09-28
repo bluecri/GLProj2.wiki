@@ -1,15 +1,15 @@
 # Render
 ## Render Process
 ####
-#### 1. normal object
-#### 2. skybox
-#### 3. particle
-#### 4. PostProcess
-###### 5. HDR
-###### 6. Bloom
-###### 7. FXAA
-#### 7. box(ui) draw
-#### 7. Text Draw
+#### > 1. normal object
+#### > 2. skybox
+#### > 3. particle
+#### > 4. PostProcess
+#### >    1. HDR
+#### >    2. Bloom
+#### >    3. FXAA
+#### > 5. box(ui) draw
+#### > 6. Text Draw
 
 ## Normal Object Draw
 #### object draw to GBuffer(4 texture : position, color, normal, depth)
