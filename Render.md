@@ -1,11 +1,11 @@
 ## Render Process
 ####
 > #### [1. Normal object](https://github.com/bluecri/GLProj2/wiki/Render#1-normal-object-draw)
-> #### [2. Skybox](https://github.com/bluecri/GLProj2/wiki/Render#1-normal-object-draw)
-> #### [3. Particle]()
-> #### [4. PostProcess]()
->> ####    [1. HDR]()
->> ####    [2. Bloom]
+> #### [2. Skybox](https://github.com/bluecri/GLProj2/wiki/Render#2-skybox)
+> #### [3. Particle](https://github.com/bluecri/GLProj2/wiki/Render#3-particle)
+> #### [4. PostProcess](https://github.com/bluecri/GLProj2/wiki/Render#4-postprocess)
+>> ####    [1. HDR](https://github.com/bluecri/GLProj2/wiki/Render#41-hdr-mipmap)
+>> ####    [2. Bloom](https://github.com/bluecri/GLProj2/wiki/Render#42-bloom-do-blooming)
 >> ####    [3. FXAA]
 > #### [5. Box(ui) draw]
 > #### [6. Text Draw]
