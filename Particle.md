@@ -1,5 +1,7 @@
 # Particle
-https://imgur.com/a/aHuAuTr
+![](https://imgur.com/a/aHuAuTr)
+####
+***
 ## Particle Entity
 * #### Particle class has Entity class as parent.
 * #### Create ParticleEntity with RParticle(shader select)
