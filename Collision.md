@@ -1,5 +1,5 @@
 # Collision
-![imgur](https://imgur.com/VOyAcmw)
+[Imgur](https://i.imgur.com/VOyAcmw.png)
 ## CollisionComponent
 * #### Has ReadWrite Lock for tbb, Rigidbody, Category MaskBit
 * #### Get Component from CollisionManager
