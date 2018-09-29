@@ -17,8 +17,7 @@
 ***
 ## OBBCollisionComponent
 * #### Has AABB covers OBB with any quaternion for slight collision detection
-![Imgur](https://imgur.com/d8p37XT.png =250x250)
-<img src="https://imgur.com/d8p37XT.png" width="200" height="400" />
+<img src="https://imgur.com/d8p37XT.png" width="400" height="400" />
 ###
 ***
 ## Octree
