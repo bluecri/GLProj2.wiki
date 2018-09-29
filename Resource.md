@@ -13,4 +13,10 @@
 * #### Use *.DDS, *.BMP texture loader in reference
 ###
 ***
+## Batching
+* #### Sort object with texture(1st) & model(2nd)
+* #### Make texture and model change drawcall as few as possible.
+
+###
+***
 #### Reference : http://www.opengl-tutorial.org/kr/beginners-tutorials/tutorial-7-model-loading/
