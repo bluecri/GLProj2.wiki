@@ -1,6 +1,6 @@
 # Model & Texture
-#### If same model, texture is used, do not create more model or texture. Return already created resource.
-#### Model & texture is distinguished by file name.
+* #### If same model, texture is used, do not create more model or texture. Return already created resource.
+* #### Model & texture is distinguished by file name.
 ###
 ***
 ## Model
