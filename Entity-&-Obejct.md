@@ -11,4 +11,4 @@
 > #### Program can have many scenes. (ex. GameScene, MenuScene..) Input is propagated to top scene and updating the scnee with deltaTime also result from scene state.
 ###
 ***
-![Imgur]([Imgur](https://i.imgur.com/F0KAgBr.png))
+![Imgur](https://i.imgur.com/F0KAgBr.png)
