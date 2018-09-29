@@ -1,5 +1,5 @@
 ## Frustum Object
-![Imgur](https://i.imgur.com/beLt2Bk.png)
+<img src="https://i.imgur.com/beLt2Bk.png" width="400" height="400"></img>
 ###
 ***
 ### * Frustum sphere
