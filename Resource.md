@@ -6,7 +6,7 @@
 ## Model
 * #### From *.obj file or vertices in code
 * #### Use EBO(element buffer object) or not
-** #### If EBO is used, drawcall function is changed
+* #### If EBO is used, drawcall function is changed
 ###
 ***
 ## Texture
