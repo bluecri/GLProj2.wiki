@@ -8,6 +8,6 @@
 ###
 ***
 ### * Check OctreeElem is overlap with frustum
-> ### If frustum is in octreeElem, recursively check children octreeElems again.
-> ### If frustum is overlap with octreeElem, test all sphere in octreeElem &  recursively check children octreeElems 1 again.
-> ### If frustum is not overlap, except octreeElem.
+> #### If frustum is in octreeElem, recursively check children octreeElems again.
+> #### If frustum is overlap with octreeElem, test all sphere in octreeElem &  recursively check children octreeElems 1 again.
+> #### If frustum is not overlap, except octreeElem.
