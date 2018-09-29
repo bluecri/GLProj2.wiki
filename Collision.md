@@ -23,7 +23,7 @@
 ## Octree
 * #### Has octree elem vector
 * #### Update collision component in octree
-> #### Collision Component update
+> #### Collision Component update with TBB parallel_do
 >> #### Check Comp is sleep or delete and push to sleep container
 >> #### Check Comp is in *Same* OctreeElem. If not, reinsert comp to octree root
 > #### Insert new & sleep Collision Component or remove component
