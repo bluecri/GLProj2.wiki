@@ -23,7 +23,7 @@
 * #### game engine logic & multi thread in game
 ###
 ***
-# Cons
+### Cons
 * #### 전방선언으로 인한 non inline problem
 * #### Collision component is child of Entity -> Collision component is parent of Entity & Make bounding volume hierarchy with children entities's collision component
 * #### none network & none animation
